@@ -189,7 +189,7 @@ function startBot() {
     await sleep(rand(3000, 6000));
 
     if (Math.random() < 0.85) {
-      bot.chat(`Hi ${player.username}, enjoy the gameee..`);
+      bot.chat(`Hi ${player.username}, enjoy the gameee...`);
     }
   });
 
