@@ -171,6 +171,11 @@ function startBot() {
   bot.on('spawn', () => {
     console.log("✅ Bot spawned");
 
+    bot.chat("/register JasmineBot@2026 JasmineBot@2026");
+    await sleep(1000);
+    bot.chat("/login JasmineBot@2026");
+    await sleep(2000);
+
     currentState = chooseState();
     lastChatTime = Date.now();
 
