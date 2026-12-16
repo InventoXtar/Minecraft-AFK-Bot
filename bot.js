@@ -1,5 +1,5 @@
 
-const mineflayer = require('@wp2508/mineflayer');
+const mineflayer = require('mineflayer');
 const config = require('./config.json');
 
 let bot;
